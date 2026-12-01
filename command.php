@@ -290,4 +290,6 @@ class S3Migration_Command
 
 }
 
-WP_CLI::add_command('aws-s3-migrate', 'S3Migration_Command');
+if ( defined( 'WP_CLI' ) && WP_CLI ) {
+	WP_CLI::add_command( 'aws-s3-migrate', 'S3Migration_Command' );
+}
